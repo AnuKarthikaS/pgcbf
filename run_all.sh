@@ -43,7 +43,7 @@ fi
 # V1 lint of the final tables and Section V
 $PY -m pytest -q tests/test_tex_lint.py tests/test_figures.py -p no:cacheprovider > "$LOGS/lint_final.log" 2>&1 \
   && tail -1 "$LOGS/lint_final.log" || { cat "$LOGS/lint_final.log"; echo "!!! final lint FAILED"; FAIL=1; }
-# V6: orchestrator red-team gates and the standalone compile + page sweep (G-A, G-I)
+# V6: red-team gates and the standalone compile
 $PY tools/redteam_gates.py "$ROOT" > "$LOGS/redteam_gates.log" 2>&1 && tail -1 "$LOGS/redteam_gates.log" \
   || { cat "$LOGS/redteam_gates.log"; echo "!!! redteam_gates FAILED"; FAIL=1; }
 $PY tools/standalone_pdf.py || { echo "!!! standalone compile / page sweep FAILED"; FAIL=1; }
