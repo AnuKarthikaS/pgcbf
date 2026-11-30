@@ -1,4 +1,4 @@
-"""tools/build_main.py (story bible Section 9): placeholder resolution from section_numbers.json, failure on an
+"""tools/build_main.py: placeholder resolution from section_numbers.json, failure on an
 unresolved placeholder, on an unused new key and on an unsourced prose numeral."""
 import json
 import os
