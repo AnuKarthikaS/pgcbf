@@ -182,7 +182,7 @@ delta_cert 0.01456; 0.00157 before R-L1). Pe is unchanged (20).
   assertion "floor not tight from the interior" are removed). The prose states only: min of h at t = 0 for both
   starts, (a)-(c) at every node, the dip floor not exercised dynamically, and points to Exp 4b.
 - **P2.** Tuning record item 7: sigma* = 0.007 (and the stale "median 0.25 h0" replaced, see item 7).
-- **P4.** `LICENSE` (MIT, 2026, The pgcbf authors) and `CITATION.cff` (placeholder author).
+- **P4.** `LICENSE` (2026, Anu Karthika, non-commercial academic research) and `CITATION.cff`.
 - **Main-paper support.** Keys `util_R1`, `util_R2` (delta_total/delta_cert, 3 significant digits) and `e6_c_delta`
   (single-rate delta_total at the deployed T_s); `tools/build_main.py` (any template, same placeholder resolution
   from `results/section_numbers.json`, fails on unresolved placeholders, unused new keys, untraceable numerals and
