@@ -1,6 +1,6 @@
 # revision 3 defect closure (repo side)
 
-One entry per defect-register ID owned (fully or jointly) by the rectifier. "Before" is the revision 2
+One entry per defect-register ID tracked during pre-submission verification. "Before" is the revision 2
 repository (`repo_baseline`, final revision 2 run); "after" is the final revision 3 run
 (`results/logs/*.json`). Every "guard" is an assertion in an experiment ledger (fails the run) or a
 pytest test.
@@ -224,7 +224,7 @@ pytest test.
 | Exp 4b tail selection | modal (`T @ (Pperp @ Y)`) instead of a nodal difference | the nodal difference left a round-off residue at near-zero tails in R1 that made the diagnostic ||Delta_perp||/(L_perp ||x_perp||) exceed one; after the fix it is <= 1 at every node and is asserted |
 | P1 | removed: Exp 4 ratio column (table + CSV), keys `e4_iratio_R2`, `e4_iratio_R1`, assertion "floor not tight from the interior"; Exp 4 prose rewritten | C12: no min_t h / Delta h_dip ratio, never "the dip is tight"; Exp 4b now carries the utilisation statement. The historical S6 entry above (ratios 5476 / 5373) and the review-round row "exp4 interior min h / Delta h_dip" are superseded |
 | P2 | design note item 7: sigma* = 0.007; stale "median 0.25 h0" replaced by the run values (criterion 0.1 h0 on half the paths; median deviation keyed `e7_noisedev`) | consistency with the R-L1 correction |
-| P4 | `LICENSE` (MIT), `CITATION.cff` | release metadata |
+| P4 | `LICENSE` (non-commercial research), `CITATION.cff` | release metadata |
 | Section V notation | Exp 4 and 4b prose avoid second-level subscripts (||x_perp|| with the weighting stated in words, d_r^T grad h~_r, L_hold ||z - z_k|| / M_z) | the first revision 4 run failed the page sweep (spans under 5.5 pt) on these symbols |
 | main paper | keys `util_R1`, `util_R2`, `e6_c_delta`; `tools/build_main.py` (+ `tests/test_build_main.py`); `tools/main_figures.py`; CSVs `exp1_budget.csv`, `exp9_wsweep_deltas.csv`; new exp1 assertions "the six budget parts sum to delta_total" (R1, R2) | revision 4 main-paper build |
 
