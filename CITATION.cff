@@ -1,11 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this software in your research, please cite it as below."
-title: "One Budget for Every Gap: Certifying Reduced-Order, Quantized, Sampled-Data Neural Barrier Controllers on the Full Plant"
+message: "If you use this software, please cite it as below."
+title: "pgcbf: companion code for 'One Budget for Every Gap'"
 type: software
 authors:
   - family-names: "Karthika"
     given-names: "Anu"
     email: "iamanukarthika@gmail.com"
     affiliation: "Independent Researcher, Chennai, India"
+    orcid: "https://orcid.org/0009-0007-6019-1848"
 repository-code: "https://github.com/AnuKarthikaS/pgcbf"
-year: 2026
+license-url: "https://github.com/AnuKarthikaS/pgcbf/blob/main/LICENSE"
+version: "1.0.1"
+date-released: "2026-12-03"
+preferred-citation:
+  type: unpublished
+  title: "One Budget for Every Gap: Certifying Reduced-Order, Quantized, Sampled-Data Neural Barrier Controllers on the Full Plant"
+  authors:
+    - family-names: "Karthika"
+      given-names: "Anu"
+  year: 2026
+  notes: "Submitted to L4DC 2027."
