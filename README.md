@@ -4,6 +4,9 @@ Anu Karthika (Independent Researcher, Chennai, India), iamanukarthika@gmail.com.
 **Supplementary material:** [`submission/supplement.pdf`](submission/supplement.pdf) (all proofs, Experiments 0-9, reproducibility record).
 The submitted paper is [`submission/main.pdf`](submission/main.pdf); both are in `submission/`; the tag `v1.0-l4dc-submission` marks the submitted state of the repository.
 
+**Author:** Anu Karthika, ORCID [0009-0007-6019-1848](https://orcid.org/0009-0007-6019-1848)
+**License:** Non-commercial academic research and evaluation only; see `LICENSE`.
+
 Implementation built from the theory sources in `paper/theory/` (the statements and proofs that appear in the
 supplement). It builds a class-(H) reaction-diffusion-advection lattice benchmark with an active advective
 ROM-tail coupling, computes every certificate quantity at run time from the operators, and checks the paper's
@@ -35,8 +38,7 @@ Table 1 are rendered from the same CSV tables and logs (`tools/main_figures.py`,
    (no number in the prose is typed by hand; fails on an unresolved placeholder or a lint hit);
 5. final lint (`tests/test_tex_lint.py`, `tests/test_figures.py`) on the generated tables, Section V
    and figures;
-6. `tools/redteam_gates.py` (hypothesis label sets, no `(H8)`, `(H5)` never the deadzone, lemma label,
-   clean-room scan);
+6. `tools/redteam_gates.py` (hypothesis label sets, no `(H8)`, `(H5)` never the deadzone, lemma label);
 7. `tools/standalone_pdf.py`: compiles Section V alone in two layouts, IEEEtran one-column (the
    combined-manuscript layout, `results/section_v_standalone.pdf`) and two-column
    (`results/section_v_standalone_twocolumn.pdf`), runs `tools/page_sweep.py` on both, renders every page to
@@ -46,6 +48,8 @@ Table 1 are rendered from the same CSV tables and logs (`tools/main_figures.py`,
    installed.
 
 To run one experiment: `cd experiments && OPENBLAS_NUM_THREADS=2 python3 exp4_theorem1.py`.
+
+Note: "Section V" and "Tables I-XV" in the scripts and logs refer to the experimental section of an earlier IEEE-format draft. That material is now Section S5 of the supplement.
 
 ## Layout
 
@@ -145,8 +149,6 @@ Hardware: cpu: Intel(R) Xeon(R) Processor @ 2.90GHz; cores on machine: 4; used: 
   against alpha = 0.05. The fluctuation criterion is met mostly by the closed-loop drift; the
   noise-induced deviation alone is 0.174 h(x0). On R2 the Corollary is infeasible even at sigma = 0
   (gamma_0 h_act = 0.007237 > margin 9.994e-4); all stochastic runs use r_W2 = 0.
-- A correction of a factor 2 in Lip(L_f h) during review: no Theorem 1 verdict changed; exp7 sigma = 0.01 is
-  now refused (sigma* 0.01 -> 0.007). See `results/defect_closure.md`.
 - exp9: below w* the single-rate ablation (c) is no longer refused, which is what bounds w* from
   below; above w*, (H6) fails. The frontier is a grid point (factor sqrt 2 resolution).
 - Ablation (d): R1 is open-loop stable; without the deadzone the limit cycle appears in the actuator
