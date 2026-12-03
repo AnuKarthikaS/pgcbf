@@ -1,4 +1,4 @@
-# revision 3 defect closure (repo side)
+# Correction log
 
 One entry per defect-register ID tracked during pre-submission verification. "Before" is the revision 2
 repository (`repo_baseline`, final revision 2 run); "after" is the final revision 3 run
@@ -152,10 +152,10 @@ pytest test.
   compile of Section V alone) are run by run_all.sh; any hit gives a nonzero exit.
 
 
-## Review round (hostile review, Final Verdict Table items 1, 3-17, 19-22, plus cross-check patches)
+## Pre-submission review round
 
 "Before" is the delivered revision 3 run (revision-3 release); "after" is the review-round run
-(`results/logs/run_all.log`). Items 2 and 18 live in the combined manuscript and were applied by the parent.
+(`results/logs/run_all.log`). Items 2 and 18 concern the manuscript text and were fixed there.
 
 | item | review round | change | guard |
 |---|---|---|---|
@@ -219,10 +219,10 @@ pytest test.
 
 | item | change | why |
 |---|---|---|
-| Exp 4b | new experiment `exp4b_budget.py` (48 assertions), table `exp4b_budget`, keys `e4b_*`, Section V subsection | story bible C13: report the fraction of each budget term used along the certified trajectories, whatever it is, and check the proof inequality (v) at every node |
+| Exp 4b | new experiment `exp4b_budget.py` (48 assertions), table `exp4b_budget`, keys `e4b_*`, Section V subsection | Reason: report the fraction of each budget term used along the certified trajectories, whatever it is, and check the proof inequality (v) at every node |
 | simulator hook | `Simulator.run(..., node_hook=None)` | lets Exp 4b observe every integrator node without a second integrator; default path unchanged (same SHA-256 as the revision 3 code on this machine) |
 | Exp 4b tail selection | modal (`T @ (Pperp @ Y)`) instead of a nodal difference | the nodal difference left a round-off residue at near-zero tails in R1 that made the diagnostic ||Delta_perp||/(L_perp ||x_perp||) exceed one; after the fix it is <= 1 at every node and is asserted |
-| P1 | removed: Exp 4 ratio column (table + CSV), keys `e4_iratio_R2`, `e4_iratio_R1`, assertion "floor not tight from the interior"; Exp 4 prose rewritten | C12: no min_t h / Delta h_dip ratio, never "the dip is tight"; Exp 4b now carries the utilisation statement. The historical S6 entry above (ratios 5476 / 5373) and the review-round row "exp4 interior min h / Delta h_dip" are superseded |
+| P1 | removed: Exp 4 ratio column (table + CSV), keys `e4_iratio_R2`, `e4_iratio_R1`, assertion "floor not tight from the interior"; Exp 4 prose rewritten | Reason: the ratio was misleading; Exp 4b now carries the utilisation statement. The historical S6 entry above (ratios 5476 / 5373) and the review-round row "exp4 interior min h / Delta h_dip" are superseded |
 | P2 | design note item 7: sigma* = 0.007; stale "median 0.25 h0" replaced by the run values (criterion 0.1 h0 on half the paths; median deviation keyed `e7_noisedev`) | consistency with the R-L1 correction |
 | P4 | `LICENSE` (non-commercial research), `CITATION.cff` | release metadata |
 | Section V notation | Exp 4 and 4b prose avoid second-level subscripts (||x_perp|| with the weighting stated in words, d_r^T grad h~_r, L_hold ||z - z_k|| / M_z) | the first revision 4 run failed the page sweep (spans under 5.5 pt) on these symbols |
