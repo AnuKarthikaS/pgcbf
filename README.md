@@ -5,7 +5,10 @@ Anu Karthika (Independent Researcher, Chennai, India), iamanukarthika@gmail.com.
 The submitted paper is [`submission/main.pdf`](submission/main.pdf); both are in `submission/`; the tag `v1.0-l4dc-submission` marks the submitted state of the repository.
 
 **Author:** Anu Karthika, ORCID [0009-0007-6019-1848](https://orcid.org/0009-0007-6019-1848)
-**License:** Non-commercial academic research and evaluation only; see `LICENSE`.
+
+**License:** Non-commercial academic research and evaluation only; see [`LICENSE`](LICENSE).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24779363.svg)](https://doi.org/10.5281/zenodo.24779363)
 
 Implementation built from the theory sources in `paper/theory/` (the statements and proofs that appear in the
 supplement). It builds a class-(H) reaction-diffusion-advection lattice benchmark with an active advective
