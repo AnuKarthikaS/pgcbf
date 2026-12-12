@@ -110,11 +110,11 @@ Details in `results/design_note.md` §4-5.
 2. **Structural finding.** Under the Euclidean-ODD supremum defining M_perp, full-strength cutoff-mode
    advection (w = 1) is not certifiable at any Pe where the open loop is unstable (certifiable c <= 0.02,
    unstable c >= 0.5). This is a limitation of the certificate (Remark rem:rda_cutoff), not of the plant.
-3. **T_s.** With the tail coupling active, the earlier T_s = 5e-4 is refused ((H6): delta_total 0.01726 >
+3. **T_s.** With the tail coupling active, the earlier T_s = 5e-4 is refused ((H6): delta_total 0.01821 >
    delta_cert 0.01455). Deployed R2 T_s = 3e-4 (tau_A 1.5e-5, tau_B 3e-5); Pe stays 20.
 4. **(H5) codesign window.** State-space LUT window empty; port-space LUT (default) with b_A = 9 in [8, 11].
 5. **(H-sat).** u_max just above the left-hand side (3.386 R2, 0.3386 R1).
-6. **Stochastic case.** z0 level 0.9, sigma* = 0.01 = largest accepted grid value; R1 T_s = 2e-3.
+6. **Stochastic case.** z0 level 0.9, sigma* = 0.007 = largest accepted grid value; R1 T_s = 2e-3.
 7. **Ablation (b)** uses b_B = 2 (b_B = 3 with learned rounding gave no violation).
 8. **(H-dz) fails in R2** (L_sec 2.39 > mu_R 0.5); it is not a Theorem-1 hypothesis; Prop. 3 is shown in R1.
 9. **Stricter refusal rule**: the codesign lower bound is required.
